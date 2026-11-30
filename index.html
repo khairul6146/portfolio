@@ -3,7 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohamad Khairul Akmal — Test, Calibration & Metrology | Power BI Automation</title>
+<title>Mohamad Khairul Akmal — Test, Calibration &amp; Metrology | Power BI Automation</title>
+<meta name="description" content="Senior specialist in automotive testing, calibration &amp; metrology — 700+ assets under ISO/IEC 17025:2017 with zero major audit findings, plus lab-wide Power BI &amp; Power Automate automation. Open to senior roles in Klang Valley.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamad Khairul Akmal — Test, Calibration &amp; Metrology">
+<meta property="og:description" content="10+ years at a global tier-1 automotive safety supplier. 700+ calibration assets, zero major audit findings, lab-wide Power BI automation.">
+<meta property="og:image" content="https://khairul6146.github.io/portfolio/profile.jpg">
+<meta property="og:url" content="https://khairul6146.github.io/portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
   /* ============ 60:30:10 CREAM × CHARCOAL × AMBER ============
      60% dominant: #F7F2E9 warm cream (background)
@@ -106,11 +114,22 @@
   .skill:hover{border-color:var(--accent)}
   .skill b{color:var(--accent);font-weight:600}
 
+  /* SKILL GROUPS */
+  .skill-groups{display:flex;flex-direction:column;gap:22px}
+  .sgroup-h{font-size:.8rem;color:var(--accent-text);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:10px;font-weight:700}
+
+  /* EDUCATION */
+  .edu{display:flex;flex-wrap:wrap;gap:12px}
+  .edu-item{background:var(--surface);backdrop-filter:blur(8px);border:1px solid rgba(30,34,42,.55);border-radius:10px;padding:14px 18px;min-width:250px;flex:1}
+  .edu-item b{display:block;color:var(--text-on-dark);font-size:.95rem}
+  .edu-item span{font-size:.8rem;color:var(--text-on-dark);opacity:.85}
+
   /* SHOWCASE */
   .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
   .card{background:var(--surface);backdrop-filter:blur(8px);border:1px solid rgba(30,34,42,.55);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
   .card:hover{transform:translateY(-4px);border-color:rgba(245,166,35,.6);box-shadow:0 8px 26px rgba(30,34,42,.18)}
-  .ph{background:repeating-linear-gradient(45deg,#262B34,#262B34 12px,#2E3440 12px,#2E3440 24px);height:160px;display:flex;align-items:center;justify-content:center;color:var(--text-on-dark);opacity:.9;font-size:.85rem;text-align:center;padding:0 16px;border-bottom:1px solid #3A4250}
+  .shot{border-bottom:1px solid #3A4250;aspect-ratio:12/7;overflow:hidden;background:#10141C}
+  .shot img{width:100%;height:100%;object-fit:cover;display:block}
   .card-body{padding:20px;flex:1;display:flex;flex-direction:column}
   .card h3{font-size:1.05rem;color:var(--text-on-dark);margin-bottom:4px}
   .card .stack{font-size:.76rem;color:var(--accent);margin-bottom:14px}
@@ -166,6 +185,7 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#showcase">Dashboards</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
       <li><a href="#certs">Certifications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -207,8 +227,8 @@
       </div>
 
       <div class="b b-wide">
-        <div class="num">17025</div>
-        <div class="lbl">ISO/IEC certified Internal Quality Auditor · IATF 16949 auditee experience</div>
+        <div class="num">ISO✦</div>
+        <div class="lbl"><b>17025</b> certified Internal Quality Auditor · IATF 16949 auditee · zero major findings across the scope</div>
       </div>
 
     </div>
@@ -219,8 +239,8 @@
 <section id="about">
   <div class="wrap about reveal">
     <h2>About</h2>
-    <p>I'm a senior specialist in automotive testing, calibration and metrology with <b>10+ years at Autoliv Hirotako</b>, the global tier-1 leader in automotive safety systems. I manage calibration and traceability for <b>700+ measurement and test equipment assets</b> under ISO/IEC 17025:2017 — sustained with <b>zero major audit findings</b> — and have hands-on IATF 16949 experience as an auditee in an automotive test environment.</p>
-    <p>My edge is the intersection of two skill sets that rarely meet: deep audit, calibration &amp; PV testing expertise, and practical Power BI / Power Apps / Power Automate development. I build the dashboards and automated controls that keep a lab permanently audit-ready.</p>
+    <p>I started on the test bench — airbag rigs and calibration plans as a technician — and grew into owning the <b>calibration &amp; traceability program for 700+ assets</b> at Autoliv Hirotako, the global tier-1 leader in automotive safety systems. A decade in the same lab taught me exactly where compliance breaks: not in the standards, but in the manual paperwork around them.</p>
+    <p>So I taught myself to build. Power BI, Power Apps, Power Automate, Office Scripts, VBA — every solution maps back to a real lab pain point: due-date chasing, audit evidence hunting, version-mismatch reports. The result is a lab that stays <b>permanently audit-ready</b> — zero major findings under ISO/IEC 17025:2017, with IATF 16949 auditee experience in an automotive test environment.</p>
     <p class="muted">Positioning: "Audit-Ready Digital QMS" — every technical feature I build maps back to a compliance control (ISO 17025 Cl. 6.4/7.5/8.4, IATF 16949 Cl. 7.1.5/10.2).</p>
   </div>
 </section>
@@ -229,21 +249,37 @@
 <section id="skills">
   <div class="wrap reveal">
     <h2>Skills</h2>
-    <div class="skills">
-      <span class="skill"><b>ISO 17025</b> auditing</span>
-      <span class="skill"><b>IATF 16949</b></span>
-      <span class="skill"><b>Power BI</b></span>
-      <span class="skill"><b>Power Apps</b></span>
-      <span class="skill"><b>Power Automate</b></span>
-      <span class="skill"><b>DAX</b></span>
-      <span class="skill"><b>Excel VBA</b></span>
-      <span class="skill"><b>Office Scripts</b></span>
-      <span class="skill"><b>SharePoint</b></span>
-      <span class="skill"><b>Calibration management</b></span>
-      <span class="skill"><b>Measurement uncertainty</b> analysis</span>
-      <span class="skill"><b>Product Validation</b> (PV) &amp; system testing</span>
-      <span class="skill"><b>DAQ &amp; sensor integration</b></span>
-      <span class="skill"><b>Kaizen</b> &amp; continuous improvement</span>
+    <div class="skill-groups">
+      <div class="sgroup">
+        <div class="sgroup-h">Compliance &amp; Auditing</div>
+        <div class="skills">
+          <span class="skill"><b>ISO 17025</b> auditing</span>
+          <span class="skill"><b>IATF 16949</b> auditee</span>
+          <span class="skill"><b>Calibration management</b></span>
+          <span class="skill"><b>Measurement uncertainty</b> analysis</span>
+          <span class="skill"><b>Kaizen</b> &amp; continuous improvement</span>
+        </div>
+      </div>
+      <div class="sgroup">
+        <div class="sgroup-h">Testing &amp; Metrology</div>
+        <div class="skills">
+          <span class="skill"><b>Product Validation</b> (PV) &amp; system testing</span>
+          <span class="skill"><b>DAQ &amp; sensor integration</b></span>
+          <span class="skill"><b>High-speed camera</b> test setups</span>
+          <span class="skill"><b>Airbag / seatbelt / steering wheel</b> systems</span>
+        </div>
+      </div>
+      <div class="sgroup">
+        <div class="sgroup-h">Automation &amp; Data</div>
+        <div class="skills">
+          <span class="skill"><b>Power BI</b></span>
+          <span class="skill"><b>Power Apps</b></span>
+          <span class="skill"><b>Power Automate</b></span>
+          <span class="skill"><b>DAX</b> / <b>Power Query</b></span>
+          <span class="skill"><b>Excel VBA</b> / <b>Office Scripts</b></span>
+          <span class="skill"><b>SharePoint</b></span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -255,7 +291,7 @@
     <div class="cards">
 
       <div class="card">
-        <div class="ph">Dashboard screenshot<br>coming soon</div>
+        <div class="shot"><img src="dash-calibration.png" alt="Calibration compliance dashboard mockup"></div>
         <div class="card-body">
           <h3>Calibration Compliance &amp; Due-Date Tracking</h3>
           <div class="stack">Power BI (DAX, Power Query) · Power Automate · SharePoint Lists</div>
@@ -268,7 +304,7 @@
       </div>
 
       <div class="card">
-        <div class="ph">Dashboard screenshot<br>coming soon</div>
+        <div class="shot"><img src="dash-audit.png" alt="Audit and NCAR monitoring dashboard mockup"></div>
         <div class="card-body">
           <h3>Audit &amp; NCAR Monitoring</h3>
           <div class="stack">Power BI · Power Automate · Excel / SharePoint</div>
@@ -281,7 +317,7 @@
       </div>
 
       <div class="card">
-        <div class="ph">Dashboard screenshot<br>coming soon</div>
+        <div class="shot"><img src="dash-kpi.png" alt="Quality KPI dashboard mockup"></div>
         <div class="card-body">
           <h3>Quality KPI / Test Result Summary</h3>
           <div class="stack">Power BI (DAX) · Power Query · Excel</div>
@@ -294,7 +330,7 @@
       </div>
 
       <div class="card">
-        <div class="ph">Dashboard screenshot<br>coming soon</div>
+        <div class="shot"><img src="dash-ncflow.png" alt="NC report automation workflow mockup"></div>
         <div class="card-body">
           <h3>NC Report Automation Workflow</h3>
           <div class="stack">Power Automate · SharePoint · Outlook / Teams</div>
@@ -307,7 +343,7 @@
       </div>
 
     </div>
-    <p class="foot-note">All figures, asset IDs, and organizational names shown are anonymized dummy data for portfolio demonstration.</p>
+    <p class="foot-note">Dashboard visuals are stylized mockups built from anonymized figures for portfolio demonstration — live Power BI walkthroughs available on request.</p>
   </div>
 </section>
 
@@ -333,12 +369,31 @@
         </ul>
       </div>
       <div class="tl-item">
-        <div class="role">Senior Technician → Technician — Autoliv Hirotako Sdn. Bhd.</div>
-        <div class="meta">Mar 2016 – Dec 2022 · Seri Kembangan, Selangor</div>
+        <div class="role">Senior Technician — Autoliv Hirotako Sdn. Bhd.</div>
+        <div class="meta">Jan 2018 – Dec 2022 · promoted from Technician · Seri Kembangan, Selangor</div>
         <ul>
           <li>Owned steering wheel testing with extended responsibility for airbag, seatbelt testing &amp; calibration activities; ensured lab testing accuracy &amp; compliance; mentored junior technicians.</li>
         </ul>
       </div>
+      <div class="tl-item">
+        <div class="role">Technician — Autoliv Hirotako Sdn. Bhd.</div>
+        <div class="meta">Mar 2016 – Dec 2017 · Seri Kembangan, Selangor</div>
+        <ul>
+          <li>Performed airbag testing and calibration planning; maintained lab equipment and monitored testing compliance.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5b. EDUCATION & LANGUAGES -->
+<section id="education">
+  <div class="wrap reveal">
+    <h2>Education &amp; Languages</h2>
+    <div class="edu">
+      <div class="edu-item"><b>Diploma, Aircraft Maintenance Engineering</b><span>Nilai University · 2013 – 2015</span></div>
+      <div class="edu-item"><b>Higher National Diploma, Mechanical Engineering</b><span>Pertama Institute of Technology · 2009 – 2012</span></div>
+      <div class="edu-item"><b>Languages</b><span>Bahasa Malaysia (native) · English (professional working proficiency)</span></div>
     </div>
   </div>
 </section>
