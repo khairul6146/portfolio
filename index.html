@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khairul Akmal — Senior Test & Calibration Quality Auditor</title>
+<style>
+  :root{
+    --navy:#0d1b2a; --navy2:#13263a; --card:#162e46; --line:#24405e;
+    --text:#e8eef5; --muted:#9db2c7; --accent:#4fc3f7; --accent2:#81d4fa;
+    --ok:#66bb6a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--navy);color:var(--text);line-height:1.6;font-size:16px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  section{padding:72px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:1.7rem;letter-spacing:.5px;margin-bottom:28px;color:#fff}
+  h2::after{content:"";display:block;width:48px;height:3px;background:var(--accent);border-radius:2px;margin-top:10px}
+  .muted{color:var(--muted)}
+
+  /* NAV */
+  nav{position:sticky;top:0;background:rgba(13,27,42,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+  nav .brand{font-weight:700;color:#fff;letter-spacing:.5px}
+  nav ul{display:flex;gap:20px;list-style:none;flex-wrap:wrap}
+  nav a{color:var(--muted);text-decoration:none;font-size:.9rem}
+  nav a:hover{color:var(--accent)}
+  @media(max-width:640px){nav ul{display:none}}
+
+  /* HERO */
+  header{padding:96px 0 80px;background:linear-gradient(160deg,var(--navy) 40%,var(--navy2))}
+  .tag{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 14px;font-size:.8rem;margin-bottom:20px}
+  header h1{font-size:2.6rem;color:#fff;line-height:1.15;margin-bottom:12px}
+  header .title{font-size:1.1rem;color:var(--accent2);margin-bottom:16px}
+  header .tagline{max-width:640px;color:var(--muted);margin-bottom:32px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem}
+  .btn-primary{background:var(--accent);color:#06263a}
+  .btn-primary:hover{background:var(--accent2)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* ABOUT */
+  .about p{max-width:760px;color:var(--text);margin-bottom:14px}
+  .about .muted{font-size:.9rem}
+
+  /* SKILLS */
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skill{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 16px;font-size:.9rem}
+  .skill b{color:var(--accent2);font-weight:600}
+
+  /* SHOWCASE */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+  .ph{background:repeating-linear-gradient(45deg,#1b3350,#1b3350 12px,#1a2f4a 12px,#1a2f4a 24px);height:170px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.85rem;text-align:center;padding:0 16px}
+  .card-body{padding:20px;flex:1;display:flex;flex-direction:column}
+  .card h3{font-size:1.05rem;color:#fff;margin-bottom:4px}
+  .card .stack{font-size:.78rem;color:var(--accent2);margin-bottom:14px}
+  .psi{font-size:.88rem;flex:1}
+  .psi p{margin-bottom:10px}
+  .psi b{color:#fff}
+  .psi .lbl{color:var(--accent);font-weight:600;text-transform:uppercase;font-size:.72rem;letter-spacing:1px;display:block;margin-bottom:2px}
+  .foot-note{margin-top:16px;font-size:.75rem;color:var(--muted);font-style:italic}
+
+  /* TIMELINE */
+  .tl{border-left:2px solid var(--line);margin-left:8px;padding-left:24px;display:flex;flex-direction:column;gap:28px}
+  .tl-item{position:relative}
+  .tl-item::before{content:"";position:absolute;left:-32px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+  .tl-item .role{color:#fff;font-weight:600}
+  .tl-item .meta{color:var(--accent2);font-size:.85rem;margin-bottom:6px}
+  .tl-item ul{margin-left:18px;color:var(--muted);font-size:.92rem}
+
+  /* CERTS */
+  .certs{display:flex;flex-wrap:wrap;gap:12px}
+  .cert{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:14px 18px;min-width:240px}
+  .cert b{display:block;color:#fff;font-size:.95rem}
+  .cert span{font-size:.8rem;color:var(--muted)}
+
+  /* CONTACT */
+  .contact p{margin-bottom:10px}
+  .contact a{color:var(--accent);text-decoration:none}
+  .contact a:hover{text-decoration:underline}
+  footer{padding:28px 0;color:var(--muted);font-size:.8rem;text-align:center}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">MOHAMAD KHAIRUL AKMAL</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#showcase">Dashboards</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certs">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- 1. HERO -->
+<header>
+  <div class="wrap">
+    <span class="tag">Open to Senior Quality / Test / Calibration roles · Klang Valley</span>
+    <h1>Mohamad Khairul Akmal</h1>
+    <div class="title">Senior Specialist — Test, Calibration &amp; Metrology | Power BI &amp; Engineering Automation</div>
+    <p class="tagline">Senior specialist in automotive testing, calibration and metrology with 10+ years at Autoliv Hirotako, the global tier-1 leader in automotive safety systems — managing 700+ measurement assets under ISO/IEC 17025:2017 with zero major audit findings, and building lab-wide automation with Power BI, Power Apps &amp; Power Automate.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://drive.google.com/open?id=15pS99LZfGNmc6ITuiWoKDEo8UDciLAxe" target="_blank" rel="noopener">Download CV</a>
+      <a class="btn btn-ghost" href="#showcase">View Dashboards ↓</a>
+    </div>
+  </div>
+</header>
+
+<!-- 2. ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <h2>About</h2>
+    <p>I'm a senior specialist in automotive testing, calibration and metrology with <b>10+ years at Autoliv Hirotako</b>, the global tier-1 leader in automotive safety systems. I manage calibration and traceability for <b>700+ measurement and test equipment assets</b> under ISO/IEC 17025:2017 — sustained with <b>zero major audit findings</b> — and have hands-on IATF 16949 experience as an auditee in an automotive test environment.</p>
+    <p>My edge is the intersection of two skill sets that rarely meet: deep audit, calibration &amp; PV testing expertise, and practical Power BI / Power Apps / Power Automate development. I build the dashboards and automated controls that keep a lab permanently audit-ready.</p>
+    <p class="muted">Positioning: "Audit-Ready Digital QMS" — every technical feature I build maps back to a compliance control (ISO 17025 Cl. 6.4/7.5/8.4, IATF 16949 Cl. 7.1.5/10.2).</p>
+  </div>
+</section>
+
+<!-- 3. SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill"><b>ISO 17025</b> auditing</span>
+      <span class="skill"><b>IATF 16949</b></span>
+      <span class="skill"><b>Power BI</b></span>
+      <span class="skill"><b>Power Automate</b></span>
+      <span class="skill"><b>DAX</b></span>
+      <span class="skill"><b>Excel</b></span>
+      <span class="skill"><b>Calibration management</b></span>
+      <span class="skill"><b>Product Validation</b> (PV) &amp; system testing</span>
+      <span class="skill"><b>DAQ &amp; sensor integration</b></span>
+      <span class="skill"><b>Measurement uncertainty</b> analysis</span>
+      <span class="skill"><b>SharePoint</b> / Office Scripts</span>
+      <span class="skill"><b>Excel VBA</b></span>
+      <span class="skill"><b>Kaizen</b> &amp; continuous improvement</span>
+    </div>
+  </div>
+</section>
+
+<!-- 4. DASHBOARD SHOWCASE -->
+<section id="showcase">
+  <div class="wrap">
+    <h2>Dashboard Showcase</h2>
+    <div class="cards">
+
+      <div class="card">
+        <div class="ph">Dashboard screenshot<br>coming soon</div>
+        <div class="card-body">
+          <h3>Calibration Compliance &amp; Due-Date Tracking</h3>
+          <div class="stack">Power BI (DAX, Power Query) · Power Automate · SharePoint Lists</div>
+          <div class="psi">
+            <p><span class="lbl">Problem</span><b></b>240+ instruments tracked in scattered spreadsheets — high risk of expired tools reaching the test bench; ~6 hrs/month of manual due-date chasing.</p>
+            <p><span class="lbl">Solution</span>Centralized register + DAX aging buckets (Overdue / ≤14d / ≤30d) with automated 30/14/7-day Outlook &amp; Teams escalation flow to owners and Lab Manager.</p>
+            <p><span class="lbl">Impact</span>Zero overdue instruments across 2 consecutive audits · tracking time cut ~85% (6 hrs → &lt;45 min/month) · certificate retrieval &lt;20 seconds via drill-through.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ph">Dashboard screenshot<br>coming soon</div>
+        <div class="card-body">
+          <h3>Audit &amp; NCAR Monitoring</h3>
+          <div class="stack">Power BI · Power Automate · Excel / SharePoint</div>
+          <div class="psi">
+            <p><span class="lbl">Problem</span>Audit schedules, non-conformances and CAPA status scattered across paper and files — hard to see open NC aging before external surveillance audits.</p>
+            <p><span class="lbl">Solution</span>Single-source audit dashboard: schedule tracker, NCAR register with aging &amp; RAG status, CAPA closure pipeline with automated reminders.</p>
+            <p><span class="lbl">Impact</span>Audit-room readiness — auditor sampling requests answered in &lt;30 seconds; no repeat findings on documentation control.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ph">Dashboard screenshot<br>coming soon</div>
+        <div class="card-body">
+          <h3>Quality KPI / Test Result Summary</h3>
+          <div class="stack">Power BI (DAX) · Power Query · Excel</div>
+          <div class="psi">
+            <p><span class="lbl">Problem</span>Monthly quality reporting built by hand in Excel — inconsistent, slow, and version-mismatch risks during document control checks.</p>
+            <p><span class="lbl">Solution</span>Automated KPI model refreshing from controlled sources: first-pass yield, test turnaround, rejection trends by rig/part — one version of the truth (ISO 17025 Cl. 8.4 records).</p>
+            <p><span class="lbl">Impact</span>Management review packs generated in minutes instead of days; single source of truth eliminated version-mismatch findings.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ph">Dashboard screenshot<br>coming soon</div>
+        <div class="card-body">
+          <h3>NC Report Automation Workflow</h3>
+          <div class="stack">Power Automate · SharePoint · Outlook / Teams</div>
+          <div class="psi">
+            <p><span class="lbl">Problem</span>Non-conformance reports raised via email chains — approvals lost, escalation inconsistent, no timestamped audit trail.</p>
+            <p><span class="lbl">Solution</span>Structured NC intake form triggering a Power Automate flow: routed approvals, tiered escalation, timestamped trail mapped to corrective action requirements (ISO 17025 Cl. 8.5 / IATF Cl. 10.2).</p>
+            <p><span class="lbl">Impact</span>Faster CAPA closure cycles and a complete, auditable evidence trail on demand.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <p class="foot-note">All figures, asset IDs, and organizational names shown are anonymized dummy data for portfolio demonstration.</p>
+  </div>
+</section>
+
+<!-- 5. EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="tl">
+      <div class="tl-item">
+        <div class="role">Executive — Test &amp; Calibration — Autoliv Hirotako Sdn. Bhd.</div>
+        <div class="meta">Jan 2025 – Present · Seri Kembangan, Selangor</div>
+        <ul>
+          <li>Manage calibration &amp; traceability for 700+ assets under ISO/IEC 17025:2017; lead Product Validation &amp; system testing for automotive safety products (airbag, seatbelt, steering wheel).</li>
+          <li>Built lab-wide automation: Power BI dashboards, Power Apps apps, Power Automate + Office Scripts workflows covering airbag, seatbelt &amp; steering wheel areas.</li>
+          <li>Established measurement uncertainty calculations for calibration systems and testing methods.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="role">Officer — Autoliv Hirotako Sdn. Bhd.</div>
+        <div class="meta">Jan 2023 – Dec 2024 · Seri Kembangan, Selangor</div>
+        <ul>
+          <li>Supervised steering wheel testing operations and guided technician team; created VBA &amp; Power Automate efficiency solutions; managed vendor tracking &amp; calibration monitoring; drove Kaizen programs.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="role">Senior Technician → Technician — Autoliv Hirotako Sdn. Bhd.</div>
+        <div class="meta">Mar 2016 – Dec 2022 · Seri Kembangan, Selangor</div>
+        <ul>
+          <li>Owned steering wheel testing with extended responsibility for airbag, seatbelt testing &amp; calibration activities; ensured lab testing accuracy &amp; compliance; mentored junior technicians.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. CERTIFICATIONS -->
+<section id="certs">
+  <div class="wrap">
+    <h2>Certifications</h2>
+    <div class="certs">
+      <div class="cert"><b>MS ISO/IEC 17025:2017 Internal Quality Auditing</b><span>Certified internal auditor · zero major findings</span></div>
+      <div class="cert"><b>IATF 16949 (Auditee)</b><span>Automotive QMS · hands-on audit experience</span></div>
+      <div class="cert"><b>Power Automate &amp; Power Query (Microsoft)</b><span>Workflow automation &amp; data transformation</span></div>
+      <div class="cert"><b>Caliper &amp; Micrometer Calibration Workshop</b><span>Dimensional metrology competency</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. CONTACT -->
+<section id="contact">
+  <div class="wrap contact">
+    <h2>Contact</h2>
+    <p>📍 Seri Kembangan, Selangor (Klang Valley)</p>
+    <p>✉️ <a href="mailto:khairul6146@gmail.com">khairul6146@gmail.com</a></p>
+    <p>📞 01110191038</p>
+    <p>💼 LinkedIn: <a href="https://www.linkedin.com/in/khairul-a-a44ba5320" target="_blank" rel="noopener">linkedin.com/in/khairul-a-a44ba5320</a></p>
+  </div>
+</section>
+
+<footer>
+  © Mohamad Khairul Akmal — Senior Specialist, Test Calibration &amp; Metrology. Portfolio preview.
+</footer>
+
+</body>
+</html>
