@@ -91,7 +91,7 @@ def header_bar(d, title):
     d.rectangle((0, 0, W, 54), fill=(10, 14, 20))
     d.ellipse((18, 20, 30, 32), fill=AMB)
     d.text((40, 16), title, font=font(18, True), fill=TXT)
-    d.text((W-180, 20), "Refreshed today", font=font(12), fill=MUT)
+    d.text((W-150, 20), "Today", font=font(12), fill=MUT)
 
 def status_pill(d, x, y, text, color):
     f = font(13, True)
@@ -116,7 +116,7 @@ im.save(f"{OUT}/dash-calibration.png")
 # ---------- 2: Audit & NCAR ----------
 im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
 header_bar(d, "Audit & NCAR Monitoring")
-status_pill(d, W-420, 12, "AUDIT-READY — RAG GREEN", GREEN)
+status_pill(d, W-390, 12, "AUDIT-READY · RAG GREEN", GREEN)
 kpi_card(d, 30, 80, 265, 120, "OPEN NCs", "3", "all minor severity", GREEN)
 kpi_card(d, 315, 80, 265, 120, "CAPA IN PROGRESS", "5", "on schedule", CYAN)
 kpi_card(d, 600, 80, 265, 120, "NC AVG AGE", "18 days", "target < 30 days", AMB)
@@ -130,21 +130,21 @@ im.save(f"{OUT}/dash-audit.png")
 # ---------- 3: Quality KPI ----------
 im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
 header_bar(d, "Quality KPI / Test Result Summary")
-status_pill(d, W-420, 12, "AUTO-REFRESH — ONE SOURCE OF TRUTH", CYAN)
+status_pill(d, W-400, 12, "AUTO-REFRESH · 1 SOURCE", CYAN)
 kpi_card(d, 30, 80, 265, 120, "FIRST-PASS YIELD", "98.6%", "+1.2 pts vs last quarter", GREEN)
 kpi_card(d, 315, 80, 265, 120, "TEST TURNAROUND", "3.2 days", "-18% after automation", CYAN)
 kpi_card(d, 600, 80, 265, 120, "REJECTIONS MTD", "7", "top: rig #4 sensor", AMB)
 kpi_card(d, 885, 80, 285, 120, "REPORTS AUTO-GEN", "46", "mgmt review pack — minutes", CYAN)
 line_chart(d, 30, 230, 740, 300, [95.1, 95.8, 96.2, 96.0, 96.9, 97.3, 97.5, 97.8, 98.1, 98.2, 98.4, 98.6], GREEN, "First-pass yield — 12-month trend (%)")
-donut(d, 985, 395, 80, [(GREEN, 78, "Pass"), (AMB, 14, "Rework"), (RED, 8, "Reject")], "Test outcomes MTD", box=(830, 230, 340, 300))
-bar_chart(d, 30, 560, 1140, 110, ["Rig 1", "Rig 2", "Rig 3", "Rig 4", "Rig 5"], [96, 98, 99, 94, 98], [CYAN, CYAN, CYAN, AMB, CYAN], "First-pass yield by test rig (%)")
+donut(d, 985, 395, 80, [(GREEN, 84, "Pass"), (AMB, 10, "Rework"), (RED, 6, "Reject")], "Test outcomes MTD (%)", box=(830, 230, 340, 300))
+bar_chart(d, 30, 560, 1140, 120, ["Rig 1: 96.1%", "Rig 2: 98.0%", "Rig 3: 99.2%", "Rig 4: 94.3%", "Rig 5: 98.4%"], [96.1, 98.0, 99.2, 94.3, 98.4], [CYAN, CYAN, CYAN, AMB, CYAN], "First-pass yield by test rig (%)")
 xlabels(d, 30, 540, 740, ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"])
 im.save(f"{OUT}/dash-kpi.png")
 
 # ---------- 4: NC Automation flow ----------
 im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
 header_bar(d, "NC Report Automation Workflow — Power Automate")
-status_pill(d, W-430, 12, "TIMESTAMPED AUDIT TRAIL — ON DEMAND", CYAN)
+status_pill(d, W-420, 12, "AUDIT TRAIL · ON DEMAND", CYAN)
 # flow diagram
 steps = [("NC intake\nform", CYAN), ("Auto log +\nNC number", CYAN), ("Owner\nrouting", AMB), ("Tiered\nescalation", AMB), ("CAPA\nclosure", GREEN)]
 bx = 60
