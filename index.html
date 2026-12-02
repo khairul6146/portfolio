@@ -300,59 +300,46 @@
     <div class="cards">
 
       <div class="card">
-        <div class="shot"><img src="dash-calibration.png" alt="Calibration compliance dashboard mockup"></div>
+        <div class="shot"><img src="pb-calib-clean.png" alt="Calibration Efficiency Report live Power BI dashboard"></div>
         <div class="card-body">
-          <h3>Calibration Compliance &amp; Due-Date Tracking</h3>
-          <div class="stack">Power BI (DAX, Power Query) · Power Automate · SharePoint Lists</div>
+          <h3>Calibration Efficiency Report</h3>
+          <div class="stack">Power BI (DAX, Power Query) · Dynamic YoY model · SharePoint data source</div>
           <div class="psi">
-            <p><span class="lbl">Problem</span>240+ instruments tracked in scattered spreadsheets, risking expired tools reaching the test bench. About 6 hrs per month lost to manual due-date chasing.</p>
-            <p><span class="lbl">Solution</span>Centralized register + DAX aging buckets (Overdue / ≤14d / ≤30d) with automated 30/14/7-day Outlook &amp; Teams escalation flow to owners and Lab Manager.</p>
-            <p><span class="lbl">Impact</span>Zero overdue instruments across 2 consecutive audits. Tracking time cut ~85% (6 hrs to under 45 min per month). Certificate retrieval under 20 seconds via drill-through.</p>
+            <p><span class="lbl">Problem</span>Calibration workload across 645 active assets was hard to read at a glance: item counts per month, area loading and completion status lived in separate reports, making budget review preparation slow.</p>
+            <p><span class="lbl">Solution</span>One live report with dynamic YoY comparisons: monthly volume trend, breakdown by calibration area, and a 12-month efficiency grid that measures every month against completion targets — no manual refresh needed.</p>
+            <p><span class="lbl">Impact</span>Year-to-date completion visible in one glance (100% on track). Budget and workforce discussions are now anchored to a single live figure set instead of month-old spreadsheets.</p>
           </div>
         </div>
       </div>
 
       <div class="card">
-        <div class="shot"><img src="dash-audit.png" alt="Audit and NCAR monitoring dashboard mockup"></div>
+        <div class="shot"><img src="pb-airbag-clean.png" alt="Airbag Deployment Summary live Power BI dashboard"></div>
         <div class="card-body">
-          <h3>Audit &amp; NCAR Monitoring</h3>
-          <div class="stack">Power BI · Power Automate · Excel / SharePoint</div>
+          <h3>Airbag Deployment Summary</h3>
+          <div class="stack">Power BI (DAX, Power Query) · Auto YoY refresh · Minimal maintenance design</div>
           <div class="psi">
-            <p><span class="lbl">Problem</span>Audit schedules, non-conformances and CAPA status scattered across paper and files. Open NC aging was hard to see before external surveillance audits.</p>
-            <p><span class="lbl">Solution</span>Single-source audit dashboard: schedule tracker, NCAR register with aging &amp; RAG status, CAPA closure pipeline with automated reminders.</p>
-            <p><span class="lbl">Impact</span>Audit-room readiness: auditor sampling requests answered in under 30 seconds, no repeat findings on documentation control.</p>
+            <p><span class="lbl">Problem</span>Deployment test volumes across dozens of models were reported manually, making it hard to see capacity demand or justify workforce and equipment spend against the previous year.</p>
+            <p><span class="lbl">Solution</span>Self-updating summary comparing current vs previous year monthly volumes, with top-model, top-module and total-model KPIs plus an insights panel that names the demand drivers automatically.</p>
+            <p><span class="lbl">Impact</span>Capacity comparison (2,800 tests, +1.3% YoY) available instantly for workforce planning and asset expenditure review — the report maintains itself with minimal or no manual intervention.</p>
           </div>
         </div>
       </div>
 
       <div class="card">
-        <div class="shot"><img src="dash-kpi.png" alt="Quality KPI dashboard mockup"></div>
+        <div class="shot"><img src="pb-sled-clean.png" alt="R16 Dynamic Sled Summary live Power BI dashboard"></div>
         <div class="card-body">
-          <h3>Quality KPI / Test Result Summary</h3>
-          <div class="stack">Power BI (DAX) · Power Query · Excel</div>
+          <h3>R16 Dynamic Sled Summary</h3>
+          <div class="stack">Power BI (DAX, Power Query) · Auto YoY refresh · Minimal maintenance design</div>
           <div class="psi">
-            <p><span class="lbl">Problem</span>Monthly quality reporting built by hand in Excel: inconsistent, slow, with version mismatch risks during document control checks.</p>
-            <p><span class="lbl">Solution</span>Automated KPI model refreshing from controlled sources: first-pass yield, test turnaround, rejection trends by rig/part: one version of the truth (ISO 17025 Cl. 8.4 records).</p>
-            <p><span class="lbl">Impact</span>Management review packs generated in minutes instead of days. A single source of truth eliminated version mismatch findings.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="shot"><img src="dash-ncflow.png" alt="NC report automation workflow mockup"></div>
-        <div class="card-body">
-          <h3>NC Report Automation Workflow</h3>
-          <div class="stack">Power Automate · SharePoint · Outlook / Teams</div>
-          <div class="psi">
-            <p><span class="lbl">Problem</span>Non-conformance reports raised via email chains: approvals lost, escalation inconsistent, no timestamped audit trail.</p>
-            <p><span class="lbl">Solution</span>Structured NC intake form triggering a Power Automate flow: routed approvals, tiered escalation, timestamped trail mapped to corrective action requirements (ISO 17025 Cl. 8.5 / IATF Cl. 10.2).</p>
-            <p><span class="lbl">Impact</span>Faster CAPA closure cycles, with a complete and auditable evidence trail on demand.</p>
+            <p><span class="lbl">Problem</span>Sled test demand shifts with customer program cycles, but planning was reactive: no quick view of current vs previous year volumes or which models drive the load.</p>
+            <p><span class="lbl">Solution</span>Same live YoY framework applied to dynamic sled testing: monthly volume comparison against an average reference line, top-model rankings, and automatic insights on demand drivers.</p>
+            <p><span class="lbl">Impact</span>Downward trend (703 tests, −23.9% YoY) surfaced early, giving planning teams evidence for capacity decisions before the gap became a budget surprise.</p>
           </div>
         </div>
       </div>
 
     </div>
-    <p class="foot-note">Dashboard visuals are stylized mockups built from anonymized figures for portfolio demonstration. Live Power BI walkthroughs available on request.</p>
+    <p class="foot-note">Dashboard screenshots are live Power BI reports; company branding and personnel names are masked for confidentiality. Live walkthroughs available on request.</p>
   </div>
 </section>
 
